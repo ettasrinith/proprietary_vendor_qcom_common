@@ -1360,7 +1360,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ImsRtpService-V1-ndk",
+    name: "vendor.qti.ImsRtpService-V1-ndk_src_disabled", // renamed: canonical copy in vendor/xiaomi/peridot blobs (system_ext), Android 17 soong duplicate-variant error
     owner: "qcom",
     strip: {
         none: true,

@@ -40,7 +40,7 @@ prebuilt_etc_xml {
 }
 
 cc_prebuilt_binary {
-    name: "cnss-daemon",
+    name: "cnss-daemon_src_disabled", // renamed: canonical copy in vendor/xiaomi/peridot blobs (vendor/bin), Android 17 soong duplicate-variant error
     owner: "qcom",
     target: {
         android_arm64: {
