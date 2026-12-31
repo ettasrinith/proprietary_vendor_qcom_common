@@ -3,7 +3,7 @@
 //
 
 soong_namespace {
-    imports: [
+    imports: ["vendor/xiaomi/peridot", 
         "vendor/qcom/common/system/perf",
     ],
 }
@@ -88,7 +88,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qcrilhook@1.0",
+    name: "vendor.qti.hardware.radio.qcrilhook@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -116,7 +116,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.dpm.api@1.0",
+    name: "com.qualcomm.qti.dpm.api@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -144,7 +144,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.imscmservice@2.0",
+    name: "com.qualcomm.qti.imscmservice@2.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -172,7 +172,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.imscmservice@2.1",
+    name: "com.qualcomm.qti.imscmservice@2.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -201,7 +201,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.imscmservice@2.2",
+    name: "com.qualcomm.qti.imscmservice@2.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -231,7 +231,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.uceservice@2.0",
+    name: "com.qualcomm.qti.uceservice@2.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -259,7 +259,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.uceservice@2.1",
+    name: "com.qualcomm.qti.uceservice@2.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -288,7 +288,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.uceservice@2.2",
+    name: "com.qualcomm.qti.uceservice@2.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -318,7 +318,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qualcomm.qti.uceservice@2.3",
+    name: "com.qualcomm.qti.uceservice@2.3_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -1932,7 +1932,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.factoryservice-V1-ndk",
+    name: "vendor.qti.data.factoryservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2031,7 +2031,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.mwqem@1.0",
+    name: "vendor.qti.data.mwqem@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2059,7 +2059,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.mwqemaidlservice-V1-ndk",
+    name: "vendor.qti.data.mwqemaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2084,7 +2084,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.data.slm@1.0",
+    name: "vendor.qti.data.slm@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2112,7 +2112,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.diaghal@1.0",
+    name: "vendor.qti.diaghal@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2344,7 +2344,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2396,7 +2396,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2421,7 +2421,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk",
+    name: "vendor.qti.hardware.data.cneaidlservice.internal.server-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2473,7 +2473,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.connection@1.0",
+    name: "vendor.qti.hardware.data.connection@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2501,7 +2501,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.connection@1.1",
+    name: "vendor.qti.hardware.data.connection@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2530,7 +2530,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.connectionfactory-V1-ndk",
+    name: "vendor.qti.hardware.data.connectionfactory-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2557,7 +2557,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.dataactivity-V1-ndk",
+    name: "vendor.qti.hardware.data.dataactivity-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2582,7 +2582,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.dynamicdds@1.0",
+    name: "vendor.qti.hardware.data.dynamicdds@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2610,7 +2610,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.dynamicdds@1.1",
+    name: "vendor.qti.hardware.data.dynamicdds@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2639,7 +2639,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2664,7 +2664,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.flow@1.0",
+    name: "vendor.qti.hardware.data.flow@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2692,7 +2692,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.flow@1.1",
+    name: "vendor.qti.hardware.data.flow@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2721,7 +2721,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.flowaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.data.flowaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2815,7 +2815,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.iwlandata-V1-ndk",
+    name: "vendor.qti.hardware.data.iwlandata-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2843,7 +2843,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.ka-V1-ndk",
+    name: "vendor.qti.hardware.data.ka-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2868,7 +2868,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.latency@1.0",
+    name: "vendor.qti.hardware.data.latency@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2896,7 +2896,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.lce@1.0",
+    name: "vendor.qti.hardware.data.lce@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2924,7 +2924,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.lceaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.data.lceaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -2977,7 +2977,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.data.qmiaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.data.qmiaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3002,7 +3002,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk",
+    name: "vendor.qti.hardware.dpmaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3027,7 +3027,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.dpmservice@1.0",
+    name: "vendor.qti.hardware.dpmservice@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3055,7 +3055,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.dpmservice@1.1",
+    name: "vendor.qti.hardware.dpmservice@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3192,7 +3192,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.mwqemadapter@1.0",
+    name: "vendor.qti.hardware.mwqemadapter@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3220,7 +3220,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk",
+    name: "vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3245,7 +3245,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.am@1.0",
+    name: "vendor.qti.hardware.radio.am@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3273,7 +3273,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.0",
+    name: "vendor.qti.hardware.radio.ims@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3301,7 +3301,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.1",
+    name: "vendor.qti.hardware.radio.ims@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3330,7 +3330,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.2",
+    name: "vendor.qti.hardware.radio.ims@1.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3360,7 +3360,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.3",
+    name: "vendor.qti.hardware.radio.ims@1.3_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3391,7 +3391,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.4",
+    name: "vendor.qti.hardware.radio.ims@1.4_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3423,7 +3423,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.5",
+    name: "vendor.qti.hardware.radio.ims@1.5_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3456,7 +3456,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.6",
+    name: "vendor.qti.hardware.radio.ims@1.6_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3490,7 +3490,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.7",
+    name: "vendor.qti.hardware.radio.ims@1.7_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3525,7 +3525,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.ims@1.8",
+    name: "vendor.qti.hardware.radio.ims@1.8_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3598,7 +3598,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.lpa@1.0",
+    name: "vendor.qti.hardware.radio.lpa@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3626,7 +3626,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.lpa@1.1",
+    name: "vendor.qti.hardware.radio.lpa@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3655,7 +3655,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.lpa@1.2",
+    name: "vendor.qti.hardware.radio.lpa@1.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3716,7 +3716,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@1.0",
+    name: "vendor.qti.hardware.radio.qtiradio@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3744,7 +3744,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.0",
+    name: "vendor.qti.hardware.radio.qtiradio@2.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3774,7 +3774,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.1",
+    name: "vendor.qti.hardware.radio.qtiradio@2.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3805,7 +3805,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.2",
+    name: "vendor.qti.hardware.radio.qtiradio@2.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3837,7 +3837,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.3",
+    name: "vendor.qti.hardware.radio.qtiradio@2.3_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3870,7 +3870,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.4",
+    name: "vendor.qti.hardware.radio.qtiradio@2.4_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3905,7 +3905,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.5",
+    name: "vendor.qti.hardware.radio.qtiradio@2.5_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -3941,7 +3941,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.qtiradio@2.6",
+    name: "vendor.qti.hardware.radio.qtiradio@2.6_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4015,7 +4015,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim@1.0",
+    name: "vendor.qti.hardware.radio.uim@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4043,7 +4043,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim@1.1",
+    name: "vendor.qti.hardware.radio.uim@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4072,7 +4072,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim@1.2",
+    name: "vendor.qti.hardware.radio.uim@1.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4102,7 +4102,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim_remote_client@1.0",
+    name: "vendor.qti.hardware.radio.uim_remote_client@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4130,7 +4130,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim_remote_client@1.1",
+    name: "vendor.qti.hardware.radio.uim_remote_client@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4159,7 +4159,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim_remote_client@1.2",
+    name: "vendor.qti.hardware.radio.uim_remote_client@1.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4189,7 +4189,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.radio.uim_remote_server@1.0",
+    name: "vendor.qti.hardware.radio.uim_remote_server@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4217,7 +4217,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.slmadapter@1.0",
+    name: "vendor.qti.hardware.slmadapter@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4245,7 +4245,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.callcapability@1.0",
+    name: "vendor.qti.ims.callcapability@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4273,7 +4273,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.callcapabilityaidlservice-V1-ndk",
+    name: "vendor.qti.ims.callcapabilityaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4298,7 +4298,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.callinfo@1.0",
+    name: "vendor.qti.ims.callinfo@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4326,7 +4326,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.configaidlservice-V1-ndk",
+    name: "vendor.qti.ims.configaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4436,7 +4436,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.connectionaidlservice-V1-ndk",
+    name: "vendor.qti.ims.connectionaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4536,7 +4536,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.factory@1.0",
+    name: "vendor.qti.ims.factory@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4566,7 +4566,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.factory@1.1",
+    name: "vendor.qti.ims.factory@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4708,7 +4708,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.factoryaidlservice-V1-ndk",
+    name: "vendor.qti.ims.factoryaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4763,7 +4763,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcsconfig@1.0",
+    name: "vendor.qti.ims.rcsconfig@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4791,7 +4791,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcsconfig@1.1",
+    name: "vendor.qti.ims.rcsconfig@1.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4820,7 +4820,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcsconfig@2.0",
+    name: "vendor.qti.ims.rcsconfig@2.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4848,7 +4848,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcsconfig@2.1",
+    name: "vendor.qti.ims.rcsconfig@2.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -4964,7 +4964,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcssipaidlservice-V1-ndk",
+    name: "vendor.qti.ims.rcssipaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5076,7 +5076,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.ims.rcsuceaidlservice-V1-ndk",
+    name: "vendor.qti.ims.rcsuceaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5126,7 +5126,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.imsrtpservice@3.0",
+    name: "vendor.qti.imsrtpservice@3.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5154,7 +5154,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.imsrtpservice@3.1",
+    name: "vendor.qti.imsrtpservice@3.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5183,7 +5183,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.latency@2.0",
+    name: "vendor.qti.latency@2.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5211,7 +5211,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.latency@2.1",
+    name: "vendor.qti.latency@2.1_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5240,7 +5240,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.latency@2.2",
+    name: "vendor.qti.latency@2.2_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
@@ -5303,7 +5303,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.latencyaidlservice-V1-ndk",
+    name: "vendor.qti.latencyaidlservice-V1-ndk_src_disabled",
     owner: "qcom",
     strip: {
         none: true,

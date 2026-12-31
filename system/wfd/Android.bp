@@ -3,7 +3,7 @@
 //
 
 soong_namespace {
-    imports: [
+    imports: ["vendor/xiaomi/peridot", 
         "vendor/qcom/common/system/av",
     ],
 }
@@ -1076,7 +1076,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.wifidisplaysession@1.0",
+    name: "vendor.qti.hardware.wifidisplaysession@1.0_src_disabled",
     owner: "qcom",
     strip: {
         none: true,
