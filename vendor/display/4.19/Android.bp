@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "hardware/qcom-caf/sm8650/display",
         "vendor/xiaomi/peridot",
         "vendor/qcom/common/vendor/qseecomd-legacy",
         "vendor/qcom/common/vendor/qseecomd",
